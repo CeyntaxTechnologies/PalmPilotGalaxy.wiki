@@ -37,7 +37,7 @@ The game explores alternative input methods for players who want to reduce their
 
 The movement-based controls also introduce a more physically interactive approach to PC gaming.
 
-Development
+##Development
 
 Palm Pilot Galaxy was developed by Dushshantha Rajkumar @ Ceyntax Technologies, a software development company. The project explores the use of gesture recognition and movement-based interaction in PC gaming, combining a science-fiction space adventure with alternative control methods.
 
