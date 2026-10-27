@@ -18,7 +18,7 @@ Distribution | Digital download
 </body>
 </html># Palm Pilot Galaxy
 
-**Palm Pilot Galaxy** is a gesture-controlled PC space game developed by **Ceyntax Technologies**. The game introduces an alternative to traditional keyboard and mouse controls by allowing players to control a spaceship using hand gestures, head movements, eye movements, and body movements through supported control modes.
+**Palm Pilot Galaxy** is a gesture-controlled PC space game developed by Dushshantha Rajkumar @ **Ceyntax Technologies**. The game introduces an alternative to traditional keyboard and mouse controls by allowing players to control a spaceship using hand gestures, head movements, eye movements, and body movements through supported control modes.
 
 The game combines space exploration and combat with gesture-based interaction, offering an alternative gaming experience that encourages physical movement and hands-free control.
 
